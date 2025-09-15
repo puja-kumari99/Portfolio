@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Puja Kumari — Web Developer Portfolio</title>
+  <!-- Google Fonts for a modern, clean look -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome for Icons (Email, LinkedIn, GitHub) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" xintegrity="sha512-Fo3rlrZj/k7uj+p4+T9d+oA2E0F9y9V0j7N2f3E6l8l+Q9O3P0C6U5/O5k7q5/sY+G+0+jE5X+11" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ======================== NAVBAR ======================== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a class="brand" href="index.html">Puja Kumari</a>
+      <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation">
+        &#9776;
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="#education" class="nav-link">Education & Achievements</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ======================== HERO / HOME SECTION ======================== -->
+  <section id="home" class="hero section">
+    <div class="hero-inner">
+      <div class="hero-text">
+          <h1 class="hero-name">Hi! I Am Puja Kumari</h1>
+          <h2 class="hero-role"><span id="typed"></span><span class="cursor">|</span></h2>
+          <p class="hero-desc">
+       A passionate web developer eager to learn and grow. I enjoy building responsive and user-friendly websites.
+          </p>
+          <div class="hero-buttons">
+              <a href="#projects" class="btn-primary">See my work </a>
+              <a href="https://drive.google.com/file/d/1aX6t5HR401nZKQzzhV6oyHhskPpCtm7R/view" target="_blank" rel="noopener" class="btn-secondary">View Resume</a>
+          </div>
+      </div>
+      <!-- Profile Picture with a glowing container -->
+      <div class="profile-pic-container">
+          <img src="formal.jpeg" alt="Puja Kumari's Profile Photo" class="profile-pic" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== ABOUT SECTION ======================== -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-content">
+        <p>
+          I am a dedicated learner with strong problem-solving skills and a passion for web technologies. My journey began with a curiosity for how websites work, which quickly turned into a passion for creating them. I enjoy bringing ideas to life through code, learning new tools, and collaborating on meaningful projects.
+        </p>
+        <p>
+          My goal is to continuously grow as a developer and contribute to real-world applications that solve problems and improve user experience.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== SKILLS SECTION ======================== -->
+  <section id="skills" class="section">
+    <div class="container">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h4>HTML5</h4>
+          <div class="bar">
+            <div class="bar-fill" data-percent="100"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h4>CSS3</h4>
+          <div class="bar">
+            <div class="bar-fill" data-percent="95"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h4>JavaScript (ES6+)</h4>
+          <div class="bar">
+            <div class="bar-fill" data-percent="80"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h4>Git & GitHub</h4>
+          <div class="bar">
+            <div class="bar-fill" data-percent="70"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h4>Responsive Design</h4>
+          <div class="bar">
+            <div class="bar-fill" data-percent="90"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h4>Soft Skills</h4>
+          <ul>
+            <li>Communication</li>
+            <li>Leadership</li>
+            <li>Teamwork</li>
+            <li>Problem-Solving</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== PROJECTS SECTION ======================== -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <img src="https://placehold.co/400x250/00bcd4/white?text=Project+1" alt="Project Thumbnail" class="project-thumb" />
+          <div class="project-content">
+            <h3>Gallery Page</h3>
+            <p>A simple, responsive gallery page showcasing images with a clean and elegant layout.</p>
+            <p class="tech-stack">**Technologies:** HTML, CSS</p>
+            <div class="project-links">
+              <a href="https://your-live-link.com/gallery" target="_blank" rel="noopener">Live Demo</a>
+              <a href="https://github.com/puja-kumari99/Gallery-page" target="_blank" rel="noopener">GitHub Repo</a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="https://placehold.co/400x250/00bcd4/white?text=Project+2" alt="Project Thumbnail" class="project-thumb" />
+          <div class="project-content">
+            <h3>Calculator</h3>
+            <p>A simple and functional calculator built using HTML, CSS, and JavaScript. Supports basic arithmetic operations.</p>
+            <p class="tech-stack">**Technologies:** HTML, CSS, JavaScript</p>
+            <div class="project-links">
+              <a href="https://your-live-link.com/calculator" target="_blank" rel="noopener">Live Demo</a>
+              <a href="https://github.com/puja-kumari99/calculator-first" target="_blank" rel="noopener">GitHub Repo</a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="https://placehold.co/400x250/00bcd4/white?text=Project+3" alt="Project Thumbnail" class="project-thumb" />
+          <div class="project-content">
+            <h3>To-Do List</h3>
+            <p>A simple to-do list application to manage tasks. Features adding, deleting, and marking tasks as complete.</p>
+            <p class="tech-stack">**Technologies:** HTML, CSS, JavaScript</p>
+            <div class="project-links">
+              <a href="https://your-live-link.com/todo" target="_blank" rel="noopener">Live Demo</a>
+              <a href="https://github.com/puja-kumari99/todo-list" target="_blank" rel="noopener">GitHub Repo</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== EDUCATION & ACHIEVEMENTS SECTION ======================== -->
+  <section id="education" class="section">
+    <div class="container">
+      <h2 class="section-title">Education & Achievements</h2>
+      <div class="edu-achieve-grid">
+        <div class="card">
+          <h3 class="card-title">Education</h3>
+          <ul class="card-list">
+            <li><strong>B.Com</strong> — Pursuing at <b>Indira Gandhi National Open University, Patna</b></li>
+            <li><strong>12th (2024)</strong> — 73% from <b>Annapurna Inter College, Uttar Pradesh</b></li>
+            <li><strong>10th (2022)</strong> — 76% from <b>Annapurna Inter College, Uttar Pradesh</b></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 class="card-title">Certifications</h3>
+          <ul class="card-list">
+            <li><strong>Certified in Web Development</strong> - (Name of Platform)</li>
+            <li><strong>Introduction to Git & GitHub</strong> - (Name of Platform)</li>
+            <li><strong>JavaScript Fundamentals</strong> - (Name of Platform)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== EXPERIENCE SECTION ======================== -->
+  <section id="experience" class="section">
+    <div class="container">
+      <h2 class="section-title">Experience</h2>
+      <div class="card experience-card">
+        <h3>IT Coordinator - My Campus</h3>
+        <p class="experience-duration"><i>Duration: Approx. 2 months</i></p>
+        <ul class="experience-list">
+          <li>Monitored and supported <b>85 campus partners</b>, ensuring smooth digital operations.</li>
+          <li>Handled technical issues like <b>Wi-Fi connectivity and system troubleshooting</b>.</li>
+          <li>Developed strong <b>problem-solving and communication skills</b> while collaborating with the team.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== CONTACT SECTION ======================== -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title">Contact</h2>
+      <div class="contact-content">
+        <p>I am actively seeking new opportunities to apply my skills. Feel free to connect with me!</p>
+        <div class="contact-links">
+          <a href="mailto:pujamaurya24@navgurukul.org" class="contact-link" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/puja-kumari-ab08a733a/" target="_blank" rel="noopener" class="contact-link" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="https://github.com/puja-kumari99" target="_blank" rel="noopener" class="contact-link" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+        </div>
+        <!-- Simple Contact Form -->
+        <form class="contact-form" action="mailto:pujamaurya24@navgurukul.org" method="GET" enctype="text/plain">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn-primary">Send Message</button>
+        </form>
+        <a href="https://drive.google.com/file/d/1aX6t5HR401nZKQzzhV6oyHhskPpCtm7R/view" download class="btn-primary" style="margin-top: 2rem;">Download Resume</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Puja Kumari — Built with ❤️</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>     
